@@ -8,7 +8,7 @@
       "dates": "15–16 Apr 2027",
       "title": "HKU ELT Summit 2027",
       "place": "Hasan Kalyoncu University, Gaziantep, with online sessions on Zoom",
-      "about": "The changing role of the 21st-century educator.",
+      "about": "In person 3,000 TL until 9 March, then 3,750 TL. The educator’s changing role.",
       "link": "https://www.hku.edu.tr/en/conferences/hku-elt-summit-en/2027/registration/",
       "button": "Registration page"
     },
@@ -34,7 +34,7 @@
       "dates": "28–30 Jan 2027",
       "title": "TeachingEnglish Online Conference 2027",
       "place": "Online",
-      "about": "British Council talks. Register separately for each day.",
+      "about": "Free British Council talks. Register separately for each day.",
       "link": "https://www.teachingenglish.org.uk/teachers/webinars/teachingenglish-online-conference-2027",
       "button": "Register"
     },
@@ -45,8 +45,23 @@
       "dates": "26 Feb 2027",
       "title": "English UK ELT Conference",
       "place": "Hilton London Canary Wharf, London",
-      "about": "Best practice for teachers and academic managers.",
+      "about": "£265, or £165 for English UK members. For teachers and academic managers.",
       "link": "https://www.englishuk.com/elt-conference",
+      "button": "Event details"
+    },
+    {
+      "category": "conferences",
+      "region": "international",
+      "end": "2027-02-26",
+      "dates": "26 Feb 2027",
+      "title": "EAP in the Era of Superdiversity",
+      "place": "Online, hosted by Heriot-Watt University",
+      "about": "BALEAP meeting on English for Academic Purposes.",
+      "alert": {
+        "end": "2026-12-31",
+        "text": "Want to present? Abstracts close on 31 December 2026."
+      },
+      "link": "https://www.baleap.org/events/upcoming-events/profile/eap-in-the-era-of-superdiversity-opportunities-and-challenges",
       "button": "Event details"
     },
     {
@@ -74,6 +89,21 @@
     {
       "category": "conferences",
       "region": "international",
+      "end": "2027-04-15",
+      "dates": "13–15 Apr 2027",
+      "title": "BALEAP Conference 2027",
+      "place": "Bush House, London, with some online sessions",
+      "about": "Until 29 January: £380 in person or £185 online for non-members. Community in EAP.",
+      "alert": {
+        "end": "2027-01-29",
+        "text": "Early booking prices end on 29 January 2027."
+      },
+      "link": "https://www.baleap.org/events/upcoming-events/profile/conference-from-precarity-to-possibility-community-and-creativity-in-eap",
+      "button": "Event details"
+    },
+    {
+      "category": "conferences",
+      "region": "international",
       "end": "2027-05-14",
       "dates": "12–14 May 2027",
       "title": "Adult Basic Skills in a Digital Age",
@@ -81,6 +111,17 @@
       "about": "European Basic Skills Network, for adult learning.",
       "link": "https://epale.ec.europa.eu/en/content/adult-basic-skills-digital-age-shared-responsibilities-learning-inclusion-and-participation",
       "button": "Event details"
+    },
+    {
+      "category": "courses",
+      "region": "turkiye",
+      "end": "2027-01-10",
+      "dates": "11–31 Jan 2027",
+      "title": "Professional Development Course Design",
+      "place": "ITI Istanbul, online",
+      "about": "£130. Apply by 10 January. For teachers and trainers planning their own PD courses.",
+      "link": "https://eltica.org/courses/professional-development-course-design-online-2026-october-19-90cb51",
+      "button": "Apply"
     },
     {
       "category": "courses",
@@ -100,7 +141,7 @@
       "dates": "15 Mar – 9 Apr 2027",
       "title": "CELTA, face to face",
       "place": "ITI Istanbul, Kağıthane, full-time",
-      "about": "Teaching English to adults. Full fee £1,430. Apply by 14 March.",
+      "about": "£1,290 until 28 February, then £1,430. Apply by 14 March.",
       "link": "https://eltica.org/courses/celta-facetoface-mar-2027-istanbul",
       "button": "Apply"
     },
@@ -111,7 +152,7 @@
       "dates": "19 Apr – 14 May 2027",
       "title": "CELTA, face to face (spring course)",
       "place": "ITI Istanbul, full-time",
-      "about": "Teaching English to adults. Full fee £1,430. Apply by 18 April.",
+      "about": "£1,290 until 31 March, then £1,430. Apply by 18 April.",
       "link": "https://eltica.org/courses/celta-facetoface-apr-2027-istanbul",
       "button": "Apply"
     },
@@ -133,7 +174,7 @@
       "dates": "1 Mar – 21 May 2027",
       "title": "DELTA Module 1 with NILE",
       "place": "NILE, online",
-      "about": "Two years of experience needed. Apply a week before the start.",
+      "about": "£804 plus VAT and a £185 exam fee. Apply by 22 February. Two years’ experience.",
       "link": "https://www.nile-elt.com/products/DELTA1",
       "button": "Course details"
     },
@@ -239,6 +280,28 @@
     {
       "category": "webinars",
       "region": "international",
+      "end": "2027-02-04",
+      "dates": "2 & 4 Feb 2027",
+      "title": "Developing Advanced Writing Skills (C1 and C2)",
+      "place": "Online, 2 Feb at 13:00 or 4 Feb at 19:00 Türkiye time",
+      "about": "Cambridge English, on teaching writing at advanced levels.",
+      "link": "https://www.cambridgeenglish.org/educators-organisations/resources-for-teachers/webinars/developing-advanced-writing-skills-practical-strategies-for-c1-advanced-and-c2-proficiency/",
+      "button": "Register"
+    },
+    {
+      "category": "webinars",
+      "region": "international",
+      "end": "2027-02-05",
+      "dates": "5 Feb 2027",
+      "title": "TeachingEnglish Online Conference 2027: MENA",
+      "place": "Online, 16:00–18:15 Türkiye time",
+      "about": "Free. Two British Council talks on resilience and classroom challenges.",
+      "link": "https://www.teachingenglish.org.uk/teachers/webinars/teachingenglish-online-conference-2027-mena",
+      "button": "Register"
+    },
+    {
+      "category": "webinars",
+      "region": "international",
       "end": "2027-02-15",
       "dates": "15 Feb 2027",
       "title": "IELTS Listening Part 4: free teacher webinar",
@@ -246,6 +309,72 @@
       "about": "British Council, on the final listening section.",
       "link": "https://takeielts.britishcouncil.org/teach-ielts/teaching-webinars",
       "button": "Register"
+    },
+    {
+      "category": "webinars",
+      "region": "international",
+      "end": "2027-02-19",
+      "dates": "19 Feb 2027",
+      "title": "21st-Century Skills Webinars",
+      "place": "Online, 15:00–18:30 Türkiye time",
+      "about": "Free. Three British Council sessions, on projects and critical thinking.",
+      "link": "https://www.teachingenglish.org.uk/teachers/webinars/21c-skills-webinars",
+      "button": "Register"
+    },
+    {
+      "category": "webinars",
+      "region": "international",
+      "end": "2027-03-15",
+      "dates": "15 Mar 2027",
+      "title": "IELTS Band Descriptors for Course Design: free teacher webinar",
+      "place": "Online, 13:00 or 18:00 Türkiye time",
+      "about": "British Council session for IELTS teachers.",
+      "link": "https://takeielts.britishcouncil.org/teach-ielts/teaching-webinars",
+      "button": "Register"
+    },
+    {
+      "category": "workshops",
+      "region": "turkiye",
+      "end": "2027-01-06",
+      "dates": "6 Jan 2027",
+      "title": "Getting More from Your Worksheet or Coursebook Page",
+      "place": "ITI Istanbul, online, 20:00–20:45 Türkiye time",
+      "about": "Free. Apply by 5 January. Adapting and extending published materials.",
+      "link": "https://eltica.org/courses/workshops-online-jan-2027-online",
+      "button": "Apply"
+    },
+    {
+      "category": "workshops",
+      "region": "turkiye",
+      "end": "2027-01-20",
+      "dates": "20 Jan 2027",
+      "title": "A Practical Guide to Receptive Skills",
+      "place": "ITI Istanbul, online, 19:00–19:45 Türkiye time",
+      "about": "Free. Apply by 19 January. Planning reading and listening lessons.",
+      "link": "https://eltica.org/courses/workshops-online-jan-2027-online-4",
+      "button": "Apply"
+    },
+    {
+      "category": "workshops",
+      "region": "turkiye",
+      "end": "2027-01-20",
+      "dates": "20 Jan 2027",
+      "title": "Incorporating Speaking Activities into Lessons",
+      "place": "ITI Istanbul, online, 20:00–20:45 Türkiye time",
+      "about": "Free. Apply by 19 January. Adding speaking to grammar-focused lessons.",
+      "link": "https://eltica.org/courses/workshops-online-jan-2027-online-2",
+      "button": "Apply"
+    },
+    {
+      "category": "workshops",
+      "region": "turkiye",
+      "end": "2027-01-27",
+      "dates": "27 Jan 2027",
+      "title": "Speak Smarter with AI",
+      "place": "ITI Istanbul, online, 20:00–20:45 Türkiye time",
+      "about": "Free. Apply by 26 January. Using AI tools for speaking practice.",
+      "link": "https://eltica.org/courses/workshops-online-jan-2027-online-3",
+      "button": "Apply"
     }
   ]
 }
