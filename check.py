@@ -29,5 +29,6 @@ for e in load("pd.json", 5, 45, ("category", "end", "dates", "place", "button"))
         if not e["alert"].get("text"): bad.append(f"{e.get('title')}: empty alert")
 for e in load("news.json", 3, 9, ("date", "source")):
     d = date(e.get("date"), e.get("title"))
+    if len(str(e.get("about"))) > 90: bad.append(f"{e.get('title')}: news text is over 90 characters")
     if d and d > D.date.today() + D.timedelta(days=1): bad.append(f"{e['title']}: date is in the future")
 print("\n".join(bad) or "OK"); sys.exit(bool(bad))
