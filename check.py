@@ -23,6 +23,7 @@ def load(f, low, high, keys):
     return items
 for e in load("pd.json", 5, 45, ("category", "end", "dates", "place", "button")):
     date(e.get("end"), e.get("title"))
+    if len(str(e.get("about"))) > 90: bad.append(f"{e.get('title')}: PD text is over 90 characters")
     if e.get("category") not in CATS: bad.append(f"{e.get('title')}: bad category")
     if "alert" in e:
         date(e["alert"].get("end"), "alert")
