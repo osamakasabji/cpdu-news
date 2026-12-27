@@ -1,4 +1,8 @@
 # CPDU news
 
-`events.json` holds the public ELT and adult learning events shown on educpdu.com. The site reads it each time the page opens.
-Run `python3 check.py` before saving a change. Public event information only.
+Public lists shown on educpdu.com, read each time the page opens:
+
+- `events.json`: ELT & Education News (dated events)
+- `opportunities.json`: PD Opportunities (courses, certificates, funding). `end` is the last day to apply or enrol.
+
+Run `python3 check.py` before saving a change. Public information only.

@@ -1,0 +1,115 @@
+{
+  "checked": "2026-12-27",
+  "events": [
+    {
+      "region": "turkiye",
+      "end": "2027-01-17",
+      "dates": "18 Jan – 21 May 2027",
+      "title": "DELTA Module 1",
+      "place": "IH Istanbul, online, part-time",
+      "about": "Weekly self-study and a two-hour live session for experienced teachers. £500 plus a £195 Cambridge fee.",
+      "link": "https://ihteachenglish.com/?p=12955",
+      "button": "Course details"
+    },
+    {
+      "region": "turkiye",
+      "end": "2027-03-14",
+      "dates": "15 Mar – 9 Apr 2027",
+      "title": "CELTA, face to face",
+      "place": "ITI Istanbul, Kağıthane, full-time",
+      "about": "Cambridge certificate in teaching English to adults. Full fee £1,430. Apply by 14 March.",
+      "link": "https://eltica.org/courses/celta-facetoface-mar-2027-istanbul",
+      "button": "Apply"
+    },
+    {
+      "region": "turkiye",
+      "end": "2027-04-18",
+      "dates": "19 Apr – 14 May 2027",
+      "title": "CELTA, face to face (spring course)",
+      "place": "ITI Istanbul, full-time",
+      "about": "Cambridge certificate in teaching English to adults. Full fee £1,430. Apply by 18 April.",
+      "link": "https://eltica.org/courses/celta-facetoface-apr-2027-istanbul",
+      "button": "Apply"
+    },
+    {
+      "region": "international",
+      "end": "2027-01-17",
+      "dates": "18 Jan – 24 Mar 2027",
+      "title": "Teaching English for Academic Purposes",
+      "place": "NILE, online",
+      "about": "Tutor-led EAP course on teaching, course design and assessment. £545. It also runs from 12 April.",
+      "link": "https://www.nile-elt.com/products/TEAPOnline",
+      "button": "Course details"
+    },
+    {
+      "region": "international",
+      "end": "2027-02-22",
+      "dates": "1 Mar – 21 May 2027",
+      "title": "DELTA Module 1 with NILE",
+      "place": "NILE, online",
+      "about": "For teachers with at least two years of experience. Apply at least one week before the start.",
+      "link": "https://www.nile-elt.com/products/DELTA1",
+      "button": "Course details"
+    },
+    {
+      "region": "international",
+      "end": "2027-03-31",
+      "dates": "Open until 31 Mar 2027",
+      "title": "Teacher Well-being",
+      "place": "British Council TeachingEnglish, online, free",
+      "about": "Self-study course on resilience and sustainable professional growth. Opens on 4 January.",
+      "link": "https://www.teachingenglish.org.uk/teachers/training-courses/teachingenglish-teacher-well-being",
+      "button": "Enrol"
+    },
+    {
+      "region": "international",
+      "end": "2027-03-31",
+      "dates": "Open until 31 Mar 2027",
+      "title": "Feedback and Error Correction",
+      "place": "British Council TeachingEnglish, online, free",
+      "about": "Self-study course on responding to learners’ mistakes.",
+      "link": "https://www.teachingenglish.org.uk/training/courses/teachingenglish-feedback-and-error-correction",
+      "button": "Enrol"
+    },
+    {
+      "region": "international",
+      "end": "2027-03-31",
+      "dates": "Open until 31 Mar 2027",
+      "title": "Digital Competences for Teaching English",
+      "place": "British Council TeachingEnglish, online, free",
+      "about": "Self-study course on using digital tools in English teaching.",
+      "link": "https://www.teachingenglish.org.uk/training/courses/digital-competences-teaching-english",
+      "button": "Enrol"
+    },
+    {
+      "region": "international",
+      "end": "2027-03-31",
+      "dates": "Open until 31 Mar 2027",
+      "title": "Project-based Learning",
+      "place": "British Council TeachingEnglish, online, free",
+      "about": "Self-study course on teaching English through projects. Opens on 4 January.",
+      "link": "https://www.teachingenglish.org.uk/training/courses/teachingenglish-project-based-learning",
+      "button": "Enrol"
+    },
+    {
+      "region": "international",
+      "end": "2027-03-31",
+      "dates": "Open until 31 Mar 2027",
+      "title": "Teaching English to Refugees and Displaced Learners",
+      "place": "British Council TeachingEnglish, online, free",
+      "about": "Self-study course for teachers working with displaced learners.",
+      "link": "https://www.teachingenglish.org.uk/training/courses/teaching-english-refugees-and-displaced-learners",
+      "button": "Enrol"
+    },
+    {
+      "region": "international",
+      "end": "2027-04-11",
+      "dates": "12 Apr – 16 Jun 2027",
+      "title": "Technology Assisted Language Learning",
+      "place": "NILE, online",
+      "about": "Eight-week course on using technology well in language classes. £545.",
+      "link": "https://www.nile-elt.com/products/TALL_Online",
+      "button": "Course details"
+    }
+  ]
+}
