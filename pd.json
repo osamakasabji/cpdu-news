@@ -1,6 +1,17 @@
 {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "items": [
+    {
+      "category": "conferences",
+      "region": "turkiye",
+      "end": "2027-02-05",
+      "dates": "5 Feb 2027",
+      "title": "Ports of Connection II: Language and Literature Conference",
+      "place": "Pîrî Reis University English Preparatory Department, Istanbul",
+      "about": "Free. Registration opens on 4 January. Perspectives on language and literature.",
+      "link": "https://prep-elt.pirireis.edu.tr/registration.html",
+      "button": "Event details"
+    },
     {
       "category": "conferences",
       "region": "turkiye",
@@ -58,8 +69,8 @@
       "place": "Online, hosted by Heriot-Watt University",
       "about": "BALEAP meeting on English for Academic Purposes.",
       "alert": {
-        "end": "2026-12-31",
-        "text": "Want to present? Abstracts close on 31 December 2026."
+        "end": "2027-01-07",
+        "text": "Want to present? Abstracts close on 7 January 2027."
       },
       "link": "https://www.baleap.org/events/upcoming-events/profile/eap-in-the-era-of-superdiversity-opportunities-and-challenges",
       "button": "Event details"
@@ -333,6 +344,17 @@
       "button": "Register"
     },
     {
+      "category": "webinars",
+      "region": "international",
+      "end": "2027-03-19",
+      "dates": "19 Mar 2027",
+      "title": "Integrating Core Skills Webinars",
+      "place": "Online, 15:00–17:15 Türkiye time",
+      "about": "Free. Two British Council sessions on building life and learning skills.",
+      "link": "https://www.teachingenglish.org.uk/teachers/webinars/integrating-core-skills-webinars",
+      "button": "Register"
+    },
+    {
       "category": "workshops",
       "region": "turkiye",
       "end": "2027-01-06",
@@ -342,6 +364,17 @@
       "about": "Free. Apply by 5 January. Adapting and extending published materials.",
       "link": "https://eltica.org/courses/workshops-online-jan-2027-online",
       "button": "Apply"
+    },
+    {
+      "category": "workshops",
+      "region": "turkiye",
+      "end": "2027-01-16",
+      "dates": "16 Jan 2027",
+      "title": "Reading for Pleasure: Helping Learners Engage with Authentic Fiction",
+      "place": "ITI Istanbul, online",
+      "about": "Free. Using authentic fiction with learners.",
+      "link": "https://eltica.org/centers/iti-istanbul",
+      "button": "Event details"
     },
     {
       "category": "workshops",
@@ -368,6 +401,17 @@
     {
       "category": "workshops",
       "region": "turkiye",
+      "end": "2027-01-23",
+      "dates": "23 Jan 2027",
+      "title": "Hearts Before Grades: Social-Emotional Learning in the Classroom",
+      "place": "ITI Istanbul, online",
+      "about": "Free. Bringing social-emotional learning into lessons.",
+      "link": "https://eltica.org/centers/iti-istanbul",
+      "button": "Event details"
+    },
+    {
+      "category": "workshops",
+      "region": "turkiye",
       "end": "2027-01-27",
       "dates": "27 Jan 2027",
       "title": "Speak Smarter with AI",
@@ -375,6 +419,17 @@
       "about": "Free. Apply by 26 January. Using AI tools for speaking practice.",
       "link": "https://eltica.org/courses/workshops-online-jan-2027-online-3",
       "button": "Apply"
+    },
+    {
+      "category": "workshops",
+      "region": "turkiye",
+      "end": "2027-01-30",
+      "dates": "30 Jan 2027",
+      "title": "Using the PEEL Technique in Speaking",
+      "place": "ITI Istanbul, online",
+      "about": "Free. Helping students give developed, supported opinions.",
+      "link": "https://eltica.org/centers/iti-istanbul",
+      "button": "Event details"
     }
   ]
 }
