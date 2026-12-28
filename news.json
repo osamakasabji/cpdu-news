@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "items": [
     {
       "region": "turkiye",
@@ -11,11 +11,27 @@
     },
     {
       "region": "turkiye",
+      "date": "2026-12-24",
+      "title": "MEB publishes new guides for listening and speaking exams",
+      "about": "Rubrics and sample videos for schools; foreign languages have their own guide.",
+      "source": "Yeni Asır, in Turkish",
+      "link": "https://www.yeniasir.com.tr/yasam/2026/12/24/dinlemeizleme-ve-konusma-sinavlarina-yonelik-uygulama-kilavuzlari-ve-ornek-videolar-yayimlandi"
+    },
+    {
+      "region": "turkiye",
       "date": "2026-12-23",
       "title": "MEB’s AI language platform DİLİM passes 453,000 users",
       "about": "German, Arabic and materials up to C1 level are planned for 2027.",
       "source": "Anadolu Agency, in Turkish",
       "link": "https://www.aa.com.tr/tr/gundem/mebin-yapay-zeka-destekli-dil-platformu-dilim-453-bin-kullaniciyi-asti-/4168144"
+    },
+    {
+      "region": "turkiye",
+      "date": "2026-12-21",
+      "title": "OECD platform features MEB’s ethics check for AI in schools",
+      "about": "Schools complete an ethics declaration before using AI in the classroom.",
+      "source": "Anadolu Agency, in Turkish",
+      "link": "https://www.aa.com.tr/tr/bilim-teknoloji/mebin-yapay-zeka-uygulamalari-etik-beyan-sistemi-oecd-platformunda-ornek-gosterildi/4165748"
     },
     {
       "region": "turkiye",
@@ -32,14 +48,6 @@
       "about": "It says trying to control AI in every assessment is unlikely to work.",
       "source": "OECD",
       "link": "https://www.oecd.org/en/publications/assessing-students-in-an-age-of-ai_880142bc-en.html"
-    },
-    {
-      "region": "international",
-      "date": "2026-12-10",
-      "title": "A teacher educator on finding new energy through a master’s",
-      "about": "Bruno Albuquerque on losing his spark and going back to study.",
-      "source": "EL Gazette",
-      "link": "https://www.elgazette.com/my-spark-for-teaching-was-dying/"
     },
     {
       "region": "international",
@@ -64,14 +72,6 @@
       "about": "Plans on teacher shortages, basic skills and AI in schools.",
       "source": "EL Gazette",
       "link": "https://www.elgazette.com/the-european-commission-to-launch-new-education-and-skills-package/"
-    },
-    {
-      "region": "international",
-      "date": "2026-10-01",
-      "title": "Cambridge report: give teachers a say in AI policy",
-      "about": "It also calls for long-term teacher training on AI.",
-      "source": "Cambridge English",
-      "link": "https://www.cambridgeenglish.org/news/view/policymakers-must-give-teachers-a-stronger-voice-on-ai-policy-in-schools-new-cambridge-report-recommends/"
     }
   ]
 }
