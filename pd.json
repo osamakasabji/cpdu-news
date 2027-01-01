@@ -40,7 +40,7 @@
       "end": "2027-01-30",
       "dates": "28–30 Jan 2027",
       "title": "TeachingEnglish Online Conference 2027",
-      "place": "Online",
+      "place": "Online, 13:00–19:15 Türkiye time",
       "about": "Free British Council talks. Register separately for each day.",
       "link": "https://www.teachingenglish.org.uk/teachers/webinars/teachingenglish-online-conference-2027",
       "button": "Register"
@@ -70,6 +70,17 @@
       },
       "link": "https://www.baleap.org/events/upcoming-events/profile/eap-in-the-era-of-superdiversity-opportunities-and-challenges",
       "button": "Event details"
+    },
+    {
+      "category": "conferences",
+      "region": "international",
+      "end": "2027-03-10",
+      "dates": "10 Mar 2027",
+      "title": "EDYOUMARATHON, 5th Edition",
+      "place": "EdYOUfest, online",
+      "about": "Free online event. The page does not give the hours yet.",
+      "link": "https://www.edyoufest.org/edyoumarathon",
+      "button": "Register"
     },
     {
       "category": "conferences",
@@ -265,6 +276,17 @@
     {
       "category": "webinars",
       "region": "international",
+      "end": "2027-01-12",
+      "dates": "12 Jan 2027",
+      "title": "Practice Makes Prepared: Speakology.AI for Oral Proficiency",
+      "place": "IALLT, online, 23:00 Türkiye time",
+      "about": "Free. Using an AI speaking tool with learners at different levels.",
+      "link": "https://iallt.org/news/free-webinar-for-january-12-2027/",
+      "button": "Register"
+    },
+    {
+      "category": "webinars",
+      "region": "international",
       "end": "2027-01-15",
       "dates": "15 Jan 2027",
       "title": "IELTS on Computer: free teacher webinar",
@@ -320,6 +342,17 @@
     {
       "category": "webinars",
       "region": "international",
+      "end": "2027-02-09",
+      "dates": "9 Feb 2027",
+      "title": "GenAI: How Do I Do My Own Professional Development?",
+      "place": "IALLT, online, 21:00 Türkiye time",
+      "about": "Free. A framework for planning your own development around generative AI.",
+      "link": "https://iallt.org/news/free-webinar-for-february-9-2027/",
+      "button": "Register"
+    },
+    {
+      "category": "webinars",
+      "region": "international",
       "end": "2027-02-15",
       "dates": "15 Feb 2027",
       "title": "IELTS Listening Part 4: free teacher webinar",
@@ -370,6 +403,17 @@
       "place": "ITI Istanbul, online, 20:00–20:45 Türkiye time",
       "about": "Free. Apply by 5 January. Adapting and extending published materials.",
       "link": "https://eltica.org/courses/workshops-online-jan-2027-online",
+      "button": "Apply"
+    },
+    {
+      "category": "workshops",
+      "region": "turkiye",
+      "end": "2027-01-13",
+      "dates": "13 Jan 2027",
+      "title": "Wellbeing and Language Learning",
+      "place": "ITI Istanbul, online",
+      "about": "Free. Apply by 12 January. Page also shows an old November date, so confirm.",
+      "link": "https://eltica.org/courses/workshops-online-nov-2026-online",
       "button": "Apply"
     },
     {
