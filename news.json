@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "items": [
     {
       "region": "turkiye",
@@ -8,6 +8,14 @@
       "about": "Pass mark of 65, 80% attendance and a two-year limit.",
       "source": "Resmî Gazete, in Turkish",
       "link": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261227-1.htm"
+    },
+    {
+      "region": "turkiye",
+      "date": "2026-12-27",
+      "title": "YÖK report counts 3,985 AI projects at universities",
+      "about": "The projects ran at 171 universities in 2025; Selçuk University had the most.",
+      "source": "Haberler.com, in Turkish",
+      "link": "https://www.haberler.com/guncel/yok-un-raporuna-gore-2025-te-171-universitede-3-20565609-haberi/"
     },
     {
       "region": "turkiye",
@@ -35,6 +43,14 @@
     },
     {
       "region": "turkiye",
+      "date": "2026-12-02",
+      "title": "Adana’s ATÜ prep school gains five-year accreditation",
+      "about": "DEDAK accredited its compulsory English preparatory programme until May 2031.",
+      "source": "Haberler.com, in Turkish",
+      "link": "https://www.haberler.com/egitim/atu-yadyo-dedak-tan-5-yillik-akreditasyon-alarak-20483690-haberi/"
+    },
+    {
+      "region": "turkiye",
       "date": "2026-11-07",
       "title": "YÖK head says bachelor’s degrees could be cut to three years",
       "about": "Preparations have taken about a year; he also wants AI skills in courses.",
@@ -56,22 +72,6 @@
       "about": "A 20-minute anonymous survey, with a certificate.",
       "source": "EL Gazette",
       "link": "https://www.elgazette.com/help-shape-the-future-of-ai-in-english-language-teaching/"
-    },
-    {
-      "region": "international",
-      "date": "2026-12-02",
-      "title": "IATEFL invites views on its future priorities",
-      "about": "Share your views in its survey.",
-      "source": "EL Gazette",
-      "link": "https://www.elgazette.com/your-voice-can-help-shape-iatefls-future/"
-    },
-    {
-      "region": "international",
-      "date": "2026-11-16",
-      "title": "European Commission proposes new support for teachers",
-      "about": "Plans on teacher shortages, basic skills and AI in schools.",
-      "source": "EL Gazette",
-      "link": "https://www.elgazette.com/the-european-commission-to-launch-new-education-and-skills-package/"
     }
   ]
 }
