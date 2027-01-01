@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28",
+  "checked": "2027-01-01",
   "items": [
     {
       "category": "conferences",
@@ -31,10 +31,6 @@
       "title": "8th TESOL Türkiye International ELT Conference",
       "place": "Nişantaşı University, Istanbul",
       "about": "1,400 TL for members, 2,000 TL for non-members. Register by 1 May.",
-      "alert": {
-        "end": "2026-12-29",
-        "text": "Want to present? Proposals close on 29 December 2026."
-      },
       "link": "https://tesolturkey.net/announcement/126/call-for-proposals",
       "button": "How to register"
     },
@@ -258,6 +254,17 @@
     {
       "category": "webinars",
       "region": "international",
+      "end": "2027-01-08",
+      "dates": "8 Jan 2027",
+      "title": "Reading Techniques for B2–C2",
+      "place": "London School Teacher Training, online, 12:00–13:00 Türkiye time",
+      "about": "Free. Apply by 7 January. Reading techniques and ways to practise them in class.",
+      "link": "https://eltica.org/courses/webinar-online-jan-2027",
+      "button": "Apply"
+    },
+    {
+      "category": "webinars",
+      "region": "international",
       "end": "2027-01-15",
       "dates": "15 Jan 2027",
       "title": "IELTS on Computer: free teacher webinar",
@@ -372,9 +379,9 @@
       "dates": "16 Jan 2027",
       "title": "Reading for Pleasure: Helping Learners Engage with Authentic Fiction",
       "place": "ITI Istanbul, online",
-      "about": "Free. Using authentic fiction with learners.",
-      "link": "https://eltica.org/centers/iti-istanbul",
-      "button": "Event details"
+      "about": "Free. Apply by 15 January. Page also mentions 9 January, so confirm the date.",
+      "link": "https://eltica.org/courses/workshops-online-jan-2027",
+      "button": "Apply"
     },
     {
       "category": "workshops",
@@ -404,10 +411,10 @@
       "end": "2027-01-23",
       "dates": "23 Jan 2027",
       "title": "Hearts Before Grades: Social-Emotional Learning in the Classroom",
-      "place": "ITI Istanbul, online",
-      "about": "Free. Bringing social-emotional learning into lessons.",
-      "link": "https://eltica.org/centers/iti-istanbul",
-      "button": "Event details"
+      "place": "ITI Istanbul, online, 17:00",
+      "about": "Free. Apply by 22 January. Bringing social-emotional learning into lessons.",
+      "link": "https://eltica.org/courses/workshops-online-jan-2027-2",
+      "button": "Apply"
     },
     {
       "category": "workshops",
@@ -423,13 +430,35 @@
     {
       "category": "workshops",
       "region": "turkiye",
+      "end": "2027-01-27",
+      "dates": "27 Jan 2027",
+      "title": "Teaching Mixed-Level Classes: Practical Ideas That Work",
+      "place": "ITI Istanbul, online, 19:00–19:45 Türkiye time",
+      "about": "Free. Apply by 26 January. Adapting tasks by level; aimed at secondary teachers.",
+      "link": "https://eltica.org/courses/workshops-online-dec-2026",
+      "button": "Apply"
+    },
+    {
+      "category": "workshops",
+      "region": "turkiye",
       "end": "2027-01-30",
       "dates": "30 Jan 2027",
       "title": "Using the PEEL Technique in Speaking",
-      "place": "ITI Istanbul, online",
-      "about": "Free. Helping students give developed, supported opinions.",
-      "link": "https://eltica.org/centers/iti-istanbul",
-      "button": "Event details"
+      "place": "ITI Istanbul, online, 17:00",
+      "about": "Free. Apply by 29 January. Helping students give developed, supported opinions.",
+      "link": "https://eltica.org/courses/workshops-online-jan-2027-3",
+      "button": "Apply"
+    },
+    {
+      "category": "funding",
+      "region": "international",
+      "end": "2027-04-30",
+      "dates": "Until 30 Apr 2027",
+      "title": "TIRF Doctoral Dissertation Grants 2027",
+      "place": "The International Research Foundation for English Language Education",
+      "about": "Up to US$5,000. Apply by 30 April. For doctoral candidates at the research stage.",
+      "link": "https://www.tirfonline.org/tirfs-2027-ddg-program-opens-today/",
+      "button": "Apply"
     }
   ]
 }
