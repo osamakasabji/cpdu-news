@@ -1,0 +1,190 @@
+{
+ "note": "The only websites the weekly updates may use. Links under \"kept\" were on the site before 1 January 2027; they stay until they are over and are not added to.",
+ "sources": [
+  {
+   "group": "Associations",
+   "name": "TESOL International",
+   "page": "https://my.tesol.org/events",
+   "site": "tesol.org"
+  },
+  {
+   "group": "Associations",
+   "name": "IATEFL",
+   "page": "https://www.iatefl.org/events/",
+   "site": "iatefl.org"
+  },
+  {
+   "group": "Associations",
+   "name": "TESOL Türkiye QUASIG",
+   "page": "https://tesolturkey.net/sig/9/quasig",
+   "site": "tesolturkey.net"
+  },
+  {
+   "group": "Associations",
+   "name": "Eaquals",
+   "page": "https://www.eaquals.org/eaquals-events/type/webinars/",
+   "site": "eaquals.org"
+  },
+  {
+   "group": "Associations",
+   "name": "IALLT",
+   "page": "https://iallt.org/resources/webinars/",
+   "site": "iallt.org"
+  },
+  {
+   "group": "Associations",
+   "name": "ALTE",
+   "page": "https://www.alte.org/events",
+   "site": "alte.org"
+  },
+  {
+   "group": "Associations",
+   "name": "ACTFL",
+   "page": "https://www.actfl.org/professional-learning/individual-workshops",
+   "site": "actfl.org"
+  },
+  {
+   "group": "Associations",
+   "name": "SPELT (Pakistan)",
+   "page": "https://spelt.org.pk/",
+   "site": "spelt.org.pk"
+  },
+  {
+   "group": "Exam boards and publishers",
+   "name": "British Council TeachingEnglish",
+   "page": "https://www.teachingenglish.org.uk/news-and-events/webinars/webinars-teachers",
+   "site": "teachingenglish.org.uk"
+  },
+  {
+   "group": "Exam boards and publishers",
+   "name": "British Council IELTS",
+   "page": "https://takeielts.britishcouncil.org/teach-ielts/teaching-webinars",
+   "site": "takeielts.britishcouncil.org"
+  },
+  {
+   "group": "Exam boards and publishers",
+   "name": "Cambridge English",
+   "page": "https://www.cambridgeenglish.org/teaching-english/resources-for-teachers/webinars/",
+   "site": "cambridgeenglish.org"
+  },
+  {
+   "group": "Exam boards and publishers",
+   "name": "LanguageCert",
+   "page": "https://www.languagecert.org/en/preparation/webinars/webinars-for-teachers",
+   "site": "languagecert.org"
+  },
+  {
+   "group": "Exam boards and publishers",
+   "name": "Trinity College London",
+   "page": "https://www.trinitycollege.com/qualifications/teaching-english/transformative-teachers",
+   "site": "trinitycollege.com"
+  },
+  {
+   "group": "Exam boards and publishers",
+   "name": "Oxford University Press",
+   "page": "https://elt.oup.com/events?cc=tr&selLanguage=en",
+   "site": "elt.oup.com"
+  },
+  {
+   "group": "Exam boards and publishers",
+   "name": "Pearson",
+   "page": "https://www.pearson.com/languages/community/webinars.html",
+   "site": "pearson.com"
+  },
+  {
+   "group": "Exam boards and publishers",
+   "name": "Macmillan English",
+   "page": "https://www.macmillanenglish.com/webinars/",
+   "site": "macmillanenglish.com"
+  },
+  {
+   "group": "Exam boards and publishers",
+   "name": "ELI Publishing",
+   "page": "https://www.elipublishing.com/webinar",
+   "site": "elipublishing.com"
+  },
+  {
+   "group": "Exam boards and publishers",
+   "name": "Helbling",
+   "page": "https://events.helbling.com/int",
+   "site": "helbling.com"
+  },
+  {
+   "group": "Teacher training and other PD",
+   "name": "ELTica (ITI Istanbul and others)",
+   "page": "https://eltica.org/courses/other",
+   "site": "eltica.org"
+  },
+  {
+   "group": "Teacher training and other PD",
+   "name": "IH London Teacher Portal",
+   "page": "https://teacherportal.ihlondon.com/course/webinars",
+   "site": "ihlondon.com"
+  },
+  {
+   "group": "Teacher training and other PD",
+   "name": "Oxford TEFL",
+   "page": "https://oxfordtefl.com/events/",
+   "site": "oxfordtefl.com"
+  },
+  {
+   "group": "Teacher training and other PD",
+   "name": "Bridge Expert Series",
+   "page": "https://bridge.edu/tefl/expertseries/",
+   "site": "bridge.edu"
+  },
+  {
+   "group": "Teacher training and other PD",
+   "name": "American English webinars",
+   "page": "https://openenglishcommunity.org/page/american-english-webinar-series/",
+   "site": "openenglishcommunity.org"
+  },
+  {
+   "group": "Teacher training and other PD",
+   "name": "EdYOUfest",
+   "page": "https://www.edyoufest.org/edyouwebinar",
+   "site": "edyoufest.org"
+  },
+  {
+   "group": "Teacher training and other PD",
+   "name": "edWeb",
+   "page": "https://home.edweb.net/webinars/",
+   "site": "edweb.net"
+  },
+  {
+   "group": "Teacher training and other PD",
+   "name": "OECD Education",
+   "page": "https://oecdedutoday.com/webinars/",
+   "site": "oecdedutoday.com"
+  },
+  {
+   "group": "Teacher training and other PD",
+   "name": "Edu Bridges",
+   "page": "https://www.edu-bridges.com/services/professional-development",
+   "site": "edu-bridges.com"
+  }
+ ],
+ "kept": [
+  "https://prep-elt.pirireis.edu.tr/registration.html",
+  "https://www.hku.edu.tr/en/conferences/hku-elt-summit-en/2027/registration/",
+  "https://www.englishuk.com/elt-conference",
+  "https://www.baleap.org/events/upcoming-events/profile/eap-in-the-era-of-superdiversity-opportunities-and-challenges",
+  "https://www.iateflconference.org/booking-information",
+  "https://www.baleap.org/events/upcoming-events/profile/conference-from-precarity-to-possibility-community-and-creativity-in-eap",
+  "https://epale.ec.europa.eu/en/content/adult-basic-skills-digital-age-shared-responsibilities-learning-inclusion-and-participation",
+  "https://ihteachenglish.com/?p=12955",
+  "https://www.nile-elt.com/products/TEAPOnline",
+  "https://www.nile-elt.com/products/DELTA1",
+  "https://www.nile-elt.com/products/TALL_Online",
+  "https://www.tirfonline.org/tirfs-2027-ddg-program-opens-today/",
+  "https://www.resmigazete.gov.tr/eskiler/2026/12/20261227-1.htm",
+  "https://www.haberler.com/guncel/yok-un-raporuna-gore-2025-te-171-universitede-3-20565609-haberi/",
+  "https://www.yeniasir.com.tr/yasam/2026/12/24/dinlemeizleme-ve-konusma-sinavlarina-yonelik-uygulama-kilavuzlari-ve-ornek-videolar-yayimlandi",
+  "https://www.aa.com.tr/tr/gundem/mebin-yapay-zeka-destekli-dil-platformu-dilim-453-bin-kullaniciyi-asti-/4168144",
+  "https://www.aa.com.tr/tr/bilim-teknoloji/mebin-yapay-zeka-uygulamalari-etik-beyan-sistemi-oecd-platformunda-ornek-gosterildi/4165748",
+  "https://www.haberler.com/egitim/atu-yadyo-dedak-tan-5-yillik-akreditasyon-alarak-20483690-haberi/",
+  "https://www.sozcu.com.tr/yok-ten-universiteler-icin-dikkat-ceken-hamle-yok-baskani-1-yildir-hazirliyoruz-diyerek-duyurdu-p376999",
+  "https://www.oecd.org/en/publications/assessing-students-in-an-age-of-ai_880142bc-en.html",
+  "https://www.elgazette.com/help-shape-the-future-of-ai-in-english-language-teaching/"
+ ]
+}

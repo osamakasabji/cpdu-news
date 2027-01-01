@@ -1,5 +1,6 @@
 """Checks pd.json and news.json before they are saved. Prints OK or the problems found."""
 import datetime as D, json, sys
+from urllib.parse import urlparse
 bad = []
 CATS = ("conferences", "webinars", "workshops", "courses", "funding")
 def date(v, w):
@@ -32,4 +33,13 @@ for e in load("news.json", 3, 9, ("date", "source")):
     d = date(e.get("date"), e.get("title"))
     if len(str(e.get("about"))) > 90: bad.append(f"{e.get('title')}: news text is over 90 characters")
     if d and d > D.date.today() + D.timedelta(days=1): bad.append(f"{e['title']}: date is in the future")
+# Only websites in sources.json may be used for new entries
+S = json.load(open("sources.json", encoding="utf-8"))
+def listed(link):
+    host = urlparse(link).netloc.lower()
+    return any(host == s["site"] or host.endswith("." + s["site"]) for s in S["sources"])
+for f in ("pd.json", "news.json"):
+    for e in json.load(open(f, encoding="utf-8"))["items"]:
+        link = str(e.get("link"))
+        if not listed(link) and link not in S["kept"]: bad.append(f"{f}: {e.get('title')}: website is not in sources.json")
 print("\n".join(bad) or "OK"); sys.exit(bool(bad))
